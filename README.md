@@ -1,0 +1,1 @@
+this was made by AI but hay the good thing is that it also works btw if you are on raspi 5 good you can run it but also try ubuntu if it does not work and or ask AI what deps you are missing... but ya this also comes with 2 things but ya seed gen VS sha1 to seed also the seed gen is cool but ya... so ya see ya.
